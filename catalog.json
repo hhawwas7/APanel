@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "updated": "2026-12-08",
+ "picons": {
+  "nile": {
+   "url": "https://raw.githubusercontent.com/hhawwas7/APanel/main/dist/nilesat-picons.zip",
+   "sha256": "bafe2cecb21324bd46b1b6b1c2ffb5ad3218ce1db3fa61e515d710cac0705553"
+  },
+  "snp_base": "https://raw.githubusercontent.com/hhawwas7/APanel/main/dist/picons-snp",
+  "snp": {
+   "sn_30w": "1058220ece344402611565a39a29b910336aab519e80486a2c88aac2abca6ec4",
+   "sn_8w": "781f85f4b1a28d941f6372abb5cdd183a713827c7f0e6b6ec5b3793d093513e8",
+   "sn_7w": "ce4cbf9c4ce22328cec78a464ea48dc086fa95966cc89f1cacecf9faec8fca4b",
+   "sn_0_8w": "0c0be0f4971c37dd1a6a0dd1bd6cbcd8878566c0ce1b9ff8864455e41fb33806",
+   "sn_1_9e": "c34d5c721bc9c957a2b81fb7f318606c4cbf52f905ad8454f6bc5f1c76088af4",
+   "sn_7e": "8bba32a788cb8928384de35115c5ccac4de2a1541c0c12a2fd2be1d0cb018022",
+   "sn_9e": "a470caf28a06b25fa337dccd15a71d0e6c850af2c601b5536228b6ca0bffd6e0",
+   "sn_13e": "e416063ea2241890e5729e38f3e29c7c1d4dba4cdac3d3adcf2276d95d2835ac",
+   "sn_16e": "cfb3b136086ba09039cebe2a4f97c360de4d989052879730def753d48a2b13ae",
+   "sn_19e": "e198abc78bca69a6d081ec9c50a38a9a98d0d757e954e76f5cde815fc731b4bc",
+   "sn_21e": "2daa6e0a21f1ead58d091764628d61f2d24ad58be59a2df89aa51a0456ad1bb1",
+   "sn_23e": "1d7d1b4928610c19572be3562bfd35a3e46977d2a6e81c7a741209cebe9dd08d",
+   "sn_25e": "75e7d01134d9c2fb9b1cdd28d1af6fed83d49d71df2b8bb2578a4775b836a643",
+   "sn_26e": "a88e35102508cf55bc09f3a7c82d67f7d99c62baa6f1b2bdb79486c6aa7ca138",
+   "sn_36e": "3b27d581050848a51873b04a331749de35de8e64bca603b2a77915a440576a3a",
+   "sn_39e": "476ad00c2d3c324a0d4b7176780841cecfad835473c06299f37ac8b850282675",
+   "sn_42e": "338e4ecb4828be92bbf346b63fc44794a01643fa5ce97bdc8ce36455453832bf",
+   "sn_45e": "a8e1692bdfa87d43b2bf813e0847302c872a30a379b30c1984297f27b08faf5d",
+   "sn_46e": "f7e97dc1da9776de19377ad0ce5e76cc041018343880ce88129814462f9d50d0",
+   "sn_52e": "a72158998f1361bd956f5c137b2c0130972ec0481ae9399b1ff8e027fb410d8d",
+   "sn_62e": "3c60b81b225f31531b0f2ec1fc8901284ca420698e66aafe40df8ad9e4d6371e",
+   "sn_nile": "a5f9337faa5b10da69af4bd96285b49bc590559f9c30490626efe5ee3de663e7"
+  }
+ },
+ "deps": {
+  "dep_pillow": [
+   "python3-pillow"
+  ],
+  "dep_requests": [
+   "python3-requests",
+   "python3-six",
+   "python3-pyopenssl"
+  ],
+  "dep_players": [
+   "exteplayer3",
+   "gstplayer",
+   "enigma2-plugin-systemplugins-serviceapp"
+  ],
+  "dep_xml": [
+   "python3-lxml",
+   "python3-beautifulsoup4",
+   "python3-xml"
+  ],
+  "dep_calendar": [
+   "python3-icalendar",
+   "python3-pytz"
+  ],
+  "dep_pymods": [
+   "python3-json",
+   "python3-netclient",
+   "python3-html",
+   "python3-sqlite3",
+   "python3-ctypes",
+   "python3-difflib"
+  ]
+ }
+}
