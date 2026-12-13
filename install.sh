@@ -2,9 +2,9 @@
 # APanel installation bootstrap. Copyright Mr. H.HAWWAS.
 # The program is distributed as a separate packaged payload.
 
-VERSION=v0.4.93
-PACKAGE_URL=https://raw.githubusercontent.com/hhawwas7/APanel/main/dist/apanel-v0.4.93.dat
-PACKAGE_SHA256=6c34ef980717811014508026b000f45f1bbc4c2b22d9733fbbff03860cb3d536
+VERSION=v0.4.94
+PACKAGE_URL=https://raw.githubusercontent.com/hhawwas7/APanel/main/dist/apanel-v0.4.94.dat
+PACKAGE_SHA256=50612fa1270c1a10686c34114d1f5f960e3251b9bc21feb5c573b4c03b082865
 
 if [ "$(id -u)" -ne 0 ] || ! command -v opkg >/dev/null 2>&1; then
     echo 'ERROR: A root Enigma2 image with opkg is required.'
