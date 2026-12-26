@@ -12,10 +12,10 @@
   "oscam": {
     "name": "OSCam",
     "package": "enigma2-plugin-softcams-oscam-emu-pcsc-levi45",
-    "version": "11968-803",
+    "version": "12086-803",
     "architecture": "all",
-    "file": "packages/oscam/current.ipk",
-    "sha256": "90f08d197025e9ea13905255e5811bb909b20616ae8962ae1d5d2674ad1b675c",
-    "source_url": "https://raw.githubusercontent.com/levi-45/Levi45Emulator/main/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_11968-803_all.ipk"
+    "file": "packages/oscam/oscam.ipk",
+    "sha256": "a6a4592f31c0d24552dec6ca7731341ade2c1f64b1419e674746f1d119e1305c",
+    "source_url": "https://www.linuxsat-support.com/thread/130592-oscamemu-for-all-by-levi45-download-only/"
   }
 }
